@@ -1,5 +1,6 @@
 # Бинарные файлы
 cmd/server/server
+server
 *.exe
 *.so
 
@@ -37,3 +38,4 @@ internal/platform/keys/
 
 # Тестовые данные
 /test/
+
