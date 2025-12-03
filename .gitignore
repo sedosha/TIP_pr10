@@ -1,0 +1,39 @@
+# Бинарные файлы
+cmd/server/server
+*.exe
+*.so
+
+# Логи
+*.log
+/tmp/
+/var/log/
+
+# Конфигурационные файлы с секретами
+.env
+*.pem
+*.key
+*.pub
+
+# Системные файлы
+.DS_Store
+Thumbs.db
+
+# IDE файлы
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Кэш Go
+go.sum
+vendor/
+
+# RSA ключи (не коммитить!)
+internal/platform/keys/
+!internal/platform/keys/.gitkeep
+
+# PID файлы
+*.pid
+
+# Тестовые данные
+/test/
