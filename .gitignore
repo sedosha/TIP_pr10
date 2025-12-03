@@ -39,3 +39,5 @@ internal/platform/keys/
 # Тестовые данные
 /test/
 
+server
+cmd/server/server
